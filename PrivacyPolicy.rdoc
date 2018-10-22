@@ -5,7 +5,7 @@ Protecting your privacy is important to us. We hope our policy is straightforwar
 
 Generally, we do not collect any PII from you when you download our iOS applications. To be specific, we do not require the consumers to get registered before downloading the application, nor do we keep track of the consumers' visits of our application, we even don't have a Server to store such PII.
 
-We may deliver advertising to you in conjunction with your use of our services. The app uses AdMob by Google is provided by Google Inc. For more information on how Google uses the collected information, please visit the Privacy Policy of Google: http://www.google.com/policies/privacy/.
+We may deliver advertising to you in conjunction with your use of our services. The app uses AdMob by Google is provided by Google Inc. For more information on how Google uses the collected information, please visit the Privacy Policy of Google: https://policies.google.com/privacy/.
 
 The only situation we may get access to your PII is when you personally decide to email us your feedback or to provide us with a bug report. The PII we may get from you in that situation are strictly limited to your name, email address and your survey response only. In above situation, Your PII will only be used for contacting you and improving our services. We will never use such information (e.g. your name and email address) for any other purposes, such as to further market our products, or to disclose your personal information to a third party for commercial gains.
 
